@@ -1,0 +1,2775 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bụi Store (buistore.vn) — Giày Chính Hãng Brand-New 100% Fullbox &amp; Limited Edition</title>
+
+    <!-- Google Fonts: Be Vietnam Pro & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#f97316',
+                            hover: '#ea580c',
+                            light: '#fff7ed',
+                            border: '#fed7aa',
+                        },
+                        surface: {
+                            DEFAULT: '#f8fafc',
+                            card: '#ffffff',
+                        }
+                    },
+                    boxShadow: {
+                        soft: '0 10px 30px -12px rgba(15, 23, 42, 0.08)',
+                        elevated: '0 22px 50px -15px rgba(15, 23, 42, 0.16)',
+                        glow: '0 10px 25px -5px rgba(249, 115, 22, 0.35)',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Standard Custom CSS (No nested rules or Tailwind utility conflicts) -->
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+            font-family: "Be Vietnam Pro", "Plus Jakarta Sans", system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .product-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.14);
+            border-color: #fdba74;
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+
+        .product-img {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .drawer-transition {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .modal-fade {
+            animation: modalFadeIn 0.2s ease-out;
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px) scale(0.985);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .typing-dot {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 9999px;
+            background-color: #94a3b8;
+            animation: typingBounce 1.2s infinite ease-in-out;
+        }
+
+        .typing-dot:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .typing-dot:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        @keyframes typingBounce {
+            0%, 80%, 100% {
+                transform: translateY(0);
+                opacity: 0.45;
+            }
+            40% {
+                transform: translateY(-5px);
+                opacity: 1;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-surface text-slate-900 antialiased selection:bg-brand selection:text-white">
+
+    <!-- ==================== 1. TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="bg-slate-950 text-white text-xs sm:text-sm border-b border-slate-800">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-10 h-10 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2 truncate">
+                <span class="inline-block w-2 h-2 rounded-full bg-brand shrink-0"></span>
+                <span class="font-medium text-slate-200 truncate">
+                    Bụi Store (<span class="text-brand font-bold">buistore.vn</span>) — Cam kết 100% chính hãng Brand-New Fullbox &amp; đổi size miễn phí trong 7 ngày.
+                </span>
+            </div>
+            <div class="hidden md:flex items-center gap-5 text-slate-300 shrink-0 font-medium">
+                <a href="#catalog" onclick="setCategoryFilter('limited')" class="hover:text-brand transition-colors">Limited Drops</a>
+                <span>•</span>
+                <span>Hotline: <a href="tel:0365798265" class="text-white hover:text-brand font-bold transition-colors">0365798265</a></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. STICKY DESKTOP HEADER ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-3.5 flex items-center justify-between gap-4 xl:gap-6">
+            <!-- Brand Logo -->
+            <a href="#" onclick="resetAllFilters()" class="flex items-center gap-3 shrink-0 group">
+                <div class="w-11 h-11 rounded-2xl bg-slate-950 group-hover:bg-brand text-white flex items-center justify-center font-display font-black text-xl tracking-tighter transition-colors shadow-sm">
+                    B
+                </div>
+                <div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="font-display font-black text-xl tracking-tight text-slate-950">BỤI STORE</span>
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-light text-brand border border-brand-border">AUTH</span>
+                    </div>
+                    <p class="text-[11px] font-semibold text-slate-500 -mt-0.5">buistore.vn</p>
+                </div>
+            </a>
+
+            <!-- Quick Category Buttons (Desktop) -->
+            <nav aria-label="Danh mục nhanh" class="hidden xl:flex items-center gap-1.5 shrink-0">
+                <button type="button" data-nav-cat="all" onclick="setCategoryFilter('all')" class="nav-cat-btn px-3.5 py-2 rounded-full text-sm font-bold bg-slate-950 text-white transition-colors">
+                    Tất cả
+                </button>
+                <button type="button" data-nav-cat="new" onclick="setCategoryFilter('new')" class="nav-cat-btn px-3.5 py-2 rounded-full text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-950 transition-colors">
+                    Mới Về
+                </button>
+                <button type="button" data-nav-cat="bestseller" onclick="setCategoryFilter('bestseller')" class="nav-cat-btn px-3.5 py-2 rounded-full text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-950 transition-colors">
+                    Bán Chạy
+                </button>
+                <button type="button" data-nav-cat="limited" onclick="setCategoryFilter('limited')" class="nav-cat-btn px-3.5 py-2 rounded-full text-sm font-semibold text-slate-600 hover:bg-brand-light hover:text-brand transition-colors">
+                    Limited Edition
+                </button>
+            </nav>
+
+            <!-- Direct Horizontal Search Bar -->
+            <div id="searchBarContainer" class="flex-1 max-w-md lg:max-w-lg relative">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                <input
+                    id="searchInput"
+                    type="text"
+                    autocomplete="off"
+                    oninput="handleSearchInput(this.value)"
+                    onfocus="handleSearchFocus()"
+                    onkeydown="handleSearchKeydown(event)"
+                    placeholder="Tìm tên giày, Jordan, Nike, Samba, New Balance..."
+                    class="w-full pl-11 pr-10 py-2.5 rounded-full bg-slate-100 border border-slate-200 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/15 transition-all"
+                >
+                <button
+                    id="clearSearchBtn"
+                    type="button"
+                    onclick="clearSearch()"
+                    title="Xóa từ khóa"
+                    class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-700 rounded-full"
+                >
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+
+                <!-- Live Search Dropdown -->
+                <div
+                    id="searchDropdown"
+                    aria-label="Gợi ý mẫu giày tìm kiếm"
+                    class="hidden absolute left-0 right-0 mt-2 bg-white rounded-2xl border border-slate-200 shadow-elevated overflow-hidden z-50"
+                >
+                    <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-100 flex items-center justify-between gap-2 text-xs">
+                        <span id="searchDropdownQueryLabel" class="font-bold text-slate-600 truncate"></span>
+                        <span id="searchDropdownCountLabel" class="font-extrabold text-brand shrink-0"></span>
+                    </div>
+                    <div id="searchDropdownResults" class="max-h-80 overflow-y-auto divide-y divide-slate-100"></div>
+                    <div id="searchDropdownFooter" class="hidden px-4 py-2.5 bg-slate-50 border-t border-slate-100">
+                        <button
+                            id="searchViewAllBtn"
+                            type="button"
+                            onclick="viewAllSearchResults()"
+                            class="w-full py-2 px-3 rounded-xl bg-slate-950 hover:bg-brand text-white text-xs font-extrabold transition-colors flex items-center justify-center gap-1.5"
+                        >
+                            <span>Xem tất cả kết quả</span>
+                            <i data-lucide="arrow-down-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Actions: Auth & Cart -->
+            <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+                <!-- Guest Auth Buttons -->
+                <div id="guestAuthControls" class="flex items-center gap-2">
+                    <button
+                        type="button"
+                        onclick="openAuthModal('login')"
+                        class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full border border-slate-200 hover:border-slate-950 text-sm font-bold text-slate-800 bg-white transition-colors"
+                    >
+                        <i data-lucide="log-in" class="w-4 h-4"></i>
+                        <span>Đăng nhập</span>
+                    </button>
+                    <button
+                        type="button"
+                        onclick="openAuthModal('register')"
+                        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-100 hover:bg-slate-200 text-sm font-bold text-slate-900 transition-colors"
+                    >
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                        <span class="hidden md:inline">Đăng ký</span>
+                    </button>
+                </div>
+
+                <!-- Logged-in Account Dropdown -->
+                <div id="userAccountControls" class="hidden relative">
+                    <button
+                        type="button"
+                        onclick="toggleUserDropdown()"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-slate-950 hover:bg-slate-800 text-white text-sm font-bold transition-colors"
+                    >
+                        <span id="userAvatarBadge" class="w-5 h-5 rounded-full bg-brand text-white text-xs font-black flex items-center justify-center">B</span>
+                        <span id="headerUserName" class="max-w-[120px] truncate">Thành viên</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-slate-300"></i>
+                    </button>
+
+                    <div id="userDropdownMenu" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-slate-200 shadow-elevated py-2 z-50">
+                        <div class="px-4 py-2.5 border-b border-slate-100">
+                            <p id="dropdownUserName" class="text-sm font-extrabold text-slate-950 truncate">Khách hàng Bụi Store</p>
+                            <p id="dropdownUserEmail" class="text-xs text-slate-500 truncate">member@buistore.vn</p>
+                            <p id="dropdownUserShippingSummary" class="text-[11px] text-amber-600 font-semibold mt-1 truncate">Chưa đủ địa chỉ / SĐT giao hàng</p>
+                        </div>
+                        <button type="button" onclick="openShippingModal(); closeUserDropdown();" class="w-full px-4 py-2.5 text-left text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-brand"></i>
+                            <span>Thông tin giao hàng</span>
+                        </button>
+                        <button type="button" onclick="openOrdersModal(); closeUserDropdown();" class="w-full px-4 py-2.5 text-left text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2.5">
+                            <i data-lucide="package" class="w-4 h-4 text-brand"></i>
+                            <span>Lịch sử đơn hàng</span>
+                        </button>
+                        <button type="button" onclick="logoutUser(); closeUserDropdown();" class="w-full px-4 py-2.5 text-left text-sm font-semibold text-rose-600 hover:bg-rose-50 flex items-center gap-2.5">
+                            <i data-lucide="log-out" class="w-4 h-4"></i>
+                            <span>Đăng xuất</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cart Button -->
+                <button
+                    type="button"
+                    onclick="toggleCartDrawer(true)"
+                    class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand hover:bg-brand-hover text-white text-sm font-bold transition-all shadow-glow"
+                >
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Giỏ hàng</span>
+                    <span id="cartCountBadge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-white text-brand text-xs font-black flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. 2-COLUMN SPLIT HERO BANNER ==================== -->
+    <section class="max-w-[1440px] mx-auto px-6 lg:px-10 pt-8 lg:pt-10">
+        <div class="bg-slate-950 text-white rounded-3xl overflow-hidden shadow-elevated border border-slate-800">
+            <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 p-7 sm:p-10 lg:p-12">
+                <!-- Left Column: Intro, CTA & Stats -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/15 border border-brand/40 text-brand text-xs font-extrabold uppercase tracking-wider">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                        <span>Brand-New 100% Fullbox • Limited Edition</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl xl:text-[54px] font-black tracking-tight leading-[1.08]">
+                        Nâng Tầm Phong Cách Cùng <span class="text-brand">Bụi Store</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Tuyển chọn những đôi sneaker chính hãng mới 100% nguyên hộp, đầy đủ phụ kiện &amp; hóa đơn kiểm định minh bạch. Từ biểu tượng Air Jordan, Nike Dunk đến các phiên bản Limited Edition giới hạn số lượng.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                        <a
+                            href="#catalog"
+                            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-brand hover:bg-brand-hover text-white text-sm font-extrabold transition-all shadow-glow"
+                        >
+                            <span>Khám phá bộ sưu tập</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <button
+                            type="button"
+                            onclick="setCategoryFilter('limited'); document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });"
+                            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-bold transition-colors"
+                        >
+                            <i data-lucide="flame" class="w-4 h-4 text-brand"></i>
+                            <span>Xem Limited Edition</span>
+                        </button>
+                    </div>
+
+                    <!-- Highlight Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-5 border-t border-slate-800 max-w-xl">
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-black text-white">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-400 font-medium mt-0.5">Chính hãng Fullbox</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-black text-brand">7 Ngày</p>
+                            <p class="text-xs sm:text-sm text-slate-400 font-medium mt-0.5">Đổi size linh hoạt</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-black text-white">24/7</p>
+                            <p class="text-xs sm:text-sm text-slate-400 font-medium mt-0.5">Tư vấn &amp; hỗ trợ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Featured Air Jordan 1 Retro High OG Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 rounded-3xl p-5 sm:p-6 border border-slate-700/80 shadow-2xl">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-brand text-white text-xs font-extrabold uppercase tracking-wide">
+                                Featured Drop
+                            </span>
+                            <span class="text-xs font-bold text-emerald-400 flex items-center gap-1">
+                                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                Legit Checked
+                            </span>
+                        </div>
+
+                        <div class="aspect-[16/11] rounded-2xl overflow-hidden bg-slate-800 mb-5">
+                            <img
+                                src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80"
+                                alt="Air Jordan 1 Retro High OG"
+                                onerror="handleImageFallback(this, 'Air Jordan 1 Retro High OG')"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+
+                        <div class="flex items-end justify-between gap-4">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-brand">Jordan • Limited Edition</p>
+                                <h2 class="font-display text-xl sm:text-2xl font-black text-white mt-0.5">
+                                    Air Jordan 1 Retro High OG
+                                </h2>
+                                <p class="text-xs text-slate-400 mt-1">Size EU 38 – 44 • Nguyên hộp &amp; dây dự phòng</p>
+                            </div>
+                            <div class="text-right shrink-0">
+                                <p class="text-xs text-slate-400 font-medium">Giá niêm yết</p>
+                                <p class="font-display text-lg sm:text-xl font-black text-white">5.450.000₫</p>
+                            </div>
+                        </div>
+
+                        <button
+                            type="button"
+                            onclick="openQuickView(1)"
+                            class="mt-5 w-full py-3 rounded-2xl bg-white hover:bg-brand text-slate-950 hover:text-white font-extrabold text-sm transition-colors flex items-center justify-center gap-2"
+                        >
+                            <i data-lucide="eye" class="w-4 h-4"></i>
+                            <span>Xem nhanh &amp; chọn size</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. 4-COLUMN HORIZONTAL TRUST BAR ==================== -->
+    <section class="max-w-[1440px] mx-auto px-6 lg:px-10 pt-7">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-soft flex items-center gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-brand-light text-brand flex items-center justify-center shrink-0">
+                    <i data-lucide="badge-check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-extrabold text-slate-950">100% Chính Hãng Fullbox</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Cam kết Authentic trọn đời, nguyên hộp</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-soft flex items-center gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-brand-light text-brand flex items-center justify-center shrink-0">
+                    <i data-lucide="repeat" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-extrabold text-slate-950">Đổi Size Trong 7 Ngày</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Hỗ trợ đổi size nhanh khi chưa sử dụng</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-soft flex items-center gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-brand-light text-brand flex items-center justify-center shrink-0">
+                    <i data-lucide="truck" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-extrabold text-slate-950">Giao Hỏa Tốc Toàn Quốc</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Đóng gói double-box chống móp hộp</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-soft flex items-center gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-brand-light text-brand flex items-center justify-center shrink-0">
+                    <i data-lucide="headphones" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-extrabold text-slate-950">Hỗ Trợ 24/7</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Tư vấn form giày &amp; đơn hàng mọi lúc</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. TOOLBAR & FULL-WIDTH 4-COLUMN PRODUCT GRID ==================== -->
+    <main id="catalog" class="max-w-[1440px] mx-auto px-6 lg:px-10 py-10 lg:py-12">
+        <!-- Toolbar -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:px-6 mb-7 shadow-soft flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+                <button
+                    type="button"
+                    onclick="toggleFilterDrawer(true)"
+                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-slate-950 hover:bg-brand text-white text-sm font-bold transition-colors shadow-sm"
+                >
+                    <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+                    <span>Bộ lọc</span>
+                    <span id="filterCountBadge" class="hidden min-w-[20px] h-5 px-1.5 rounded-full bg-brand text-white text-xs font-black items-center justify-center">0</span>
+                </button>
+
+                <span class="hidden sm:inline-block w-px h-6 bg-slate-200"></span>
+
+                <p id="productCountLabel" class="text-sm font-bold text-slate-800">Hiển thị 12 sản phẩm</p>
+
+                <div id="activeFilterChips" class="flex flex-wrap items-center gap-2"></div>
+            </div>
+
+            <div class="flex items-center gap-2.5 shrink-0">
+                <label for="sortSelect" class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Sắp xếp:</label>
+                <select
+                    id="sortSelect"
+                    onchange="renderProducts()"
+                    class="px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand cursor-pointer"
+                >
+                    <option value="featured">Nổi bật</option>
+                    <option value="price-asc">Giá: Thấp đến cao</option>
+                    <option value="price-desc">Giá: Cao đến thấp</option>
+                    <option value="newest">Mới nhất</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- 4-Column Product Grid -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden bg-white rounded-3xl border border-slate-200 p-14 text-center shadow-soft">
+            <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="search-x" class="w-8 h-8"></i>
+            </div>
+            <h3 class="font-display text-xl font-black text-slate-950">Không tìm thấy sản phẩm phù hợp</h3>
+            <p class="text-sm text-slate-500 mt-1.5 max-w-md mx-auto">
+                Hãy thử đổi từ khóa tìm kiếm hoặc đặt lại bộ lọc để xem toàn bộ giày chính hãng tại Bụi Store.
+            </p>
+            <button
+                type="button"
+                onclick="resetAllFilters()"
+                class="mt-6 px-6 py-3 rounded-full bg-slate-950 hover:bg-brand text-white text-sm font-bold transition-colors"
+            >
+                Đặt lại tất cả bộ lọc
+            </button>
+        </div>
+    </main>
+
+    <!-- ==================== LEFT FILTER DRAWER ==================== -->
+    <div id="filterBackdrop" onclick="toggleFilterDrawer(false)" class="fixed inset-0 z-50 bg-slate-950/55 backdrop-blur-xs hidden"></div>
+    <aside
+        id="filterDrawer"
+        aria-label="Bộ lọc sản phẩm"
+        class="fixed top-0 left-0 z-50 h-full w-full max-w-sm bg-white shadow-elevated border-r border-slate-200 -translate-x-full drawer-transition flex flex-col"
+    >
+        <!-- Drawer Header -->
+        <div class="px-6 py-5 border-b border-slate-200 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-brand-light text-brand flex items-center justify-center">
+                    <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <h2 class="font-display text-base font-black text-slate-950 uppercase tracking-tight">Bộ Lọc Sản Phẩm</h2>
+                    <p class="text-xs text-slate-500">Tùy chỉnh danh mục, hãng, giá &amp; size</p>
+                </div>
+            </div>
+            <button
+                type="button"
+                onclick="toggleFilterDrawer(false)"
+                aria-label="Đóng bộ lọc"
+                class="p-2 rounded-full text-slate-500 hover:text-slate-950 hover:bg-slate-100 transition-colors"
+            >
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Drawer Body -->
+        <div class="flex-1 overflow-y-auto px-6 py-5 space-y-6">
+            <!-- Danh mục -->
+            <div>
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Danh mục</h3>
+                <div id="drawerCategories" class="space-y-1.5">
+                    <button type="button" data-filter-cat="all" onclick="setCategoryFilter('all')" class="drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold bg-slate-950 text-white transition-colors">
+                        <span>Tất cả</span>
+                        <span id="catCountAll" class="text-xs opacity-80">12</span>
+                    </button>
+                    <button type="button" data-filter-cat="new" onclick="setCategoryFilter('new')" class="drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+                        <span>Mới Về</span>
+                        <span id="catCountNew" class="text-xs text-slate-400">0</span>
+                    </button>
+                    <button type="button" data-filter-cat="bestseller" onclick="setCategoryFilter('bestseller')" class="drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+                        <span>Bán Chạy</span>
+                        <span id="catCountBestseller" class="text-xs text-slate-400">0</span>
+                    </button>
+                    <button type="button" data-filter-cat="limited" onclick="setCategoryFilter('limited')" class="drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+                        <span>Limited Edition</span>
+                        <span id="catCountLimited" class="text-xs text-slate-400">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Thương hiệu -->
+            <div class="pt-5 border-t border-slate-100">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Thương hiệu</h3>
+                <div id="drawerBrands" class="space-y-2.5"></div>
+            </div>
+
+            <!-- Khoảng giá -->
+            <div class="pt-5 border-t border-slate-100">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Khoảng giá</h3>
+                <div class="space-y-2.5">
+                    <label class="flex items-center gap-2.5 text-sm font-medium text-slate-700 cursor-pointer hover:text-brand">
+                        <input type="radio" name="priceRange" value="all" checked onchange="setPriceFilter(this.value)" class="accent-brand w-4 h-4">
+                        <span>Tất cả mức giá</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 text-sm font-medium text-slate-700 cursor-pointer hover:text-brand">
+                        <input type="radio" name="priceRange" value="under2m" onchange="setPriceFilter(this.value)" class="accent-brand w-4 h-4">
+                        <span>Dưới 2 triệu</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 text-sm font-medium text-slate-700 cursor-pointer hover:text-brand">
+                        <input type="radio" name="priceRange" value="2to4m" onchange="setPriceFilter(this.value)" class="accent-brand w-4 h-4">
+                        <span>2 – 4 triệu</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 text-sm font-medium text-slate-700 cursor-pointer hover:text-brand">
+                        <input type="radio" name="priceRange" value="over4m" onchange="setPriceFilter(this.value)" class="accent-brand w-4 h-4">
+                        <span>Trên 4 triệu</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Kích cỡ EU -->
+            <div class="pt-5 border-t border-slate-100">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Kích cỡ EU (36 – 44)</h3>
+                <div id="drawerSizes" class="grid grid-cols-5 gap-2"></div>
+            </div>
+        </div>
+
+        <!-- Drawer Footer -->
+        <div class="p-5 border-t border-slate-200 bg-slate-50 flex items-center gap-3 shrink-0">
+            <button
+                type="button"
+                onclick="resetAllFilters()"
+                class="flex-1 py-3 rounded-full bg-white hover:bg-slate-100 border border-slate-300 text-sm font-bold text-slate-700 transition-colors"
+            >
+                Đặt lại
+            </button>
+            <button
+                id="applyFilterBtn"
+                type="button"
+                onclick="toggleFilterDrawer(false)"
+                class="flex-[1.6] py-3 rounded-full bg-brand hover:bg-brand-hover text-white text-sm font-extrabold transition-colors shadow-glow"
+            >
+                Áp dụng bộ lọc (12)
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== 7. QUICK VIEW MODAL (2-COLUMN) ==================== -->
+    <div id="quickViewModal" onclick="handleBackdropClose(event, 'quickViewModal', closeQuickView)" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="modal-fade bg-white rounded-3xl max-w-4xl w-full overflow-hidden shadow-elevated border border-slate-200 grid grid-cols-1 md:grid-cols-12 relative">
+            <button
+                type="button"
+                onclick="closeQuickView()"
+                aria-label="Đóng xem nhanh"
+                class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-700 transition-colors"
+            >
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Left Column: Product Image -->
+            <div class="md:col-span-6 bg-slate-100 flex items-center justify-center p-6 md:p-8">
+                <div class="aspect-square w-full rounded-2xl overflow-hidden bg-white shadow-sm">
+                    <img id="qvImage" src="" alt="" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Right Column: Details & Size Selector -->
+            <div class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span id="qvBrand" class="text-xs font-extrabold uppercase tracking-wider text-brand"></span>
+                        <span class="text-slate-300">•</span>
+                        <span id="qvStatusBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+                    </div>
+
+                    <h2 id="qvName" class="font-display text-2xl font-black text-slate-950 leading-snug"></h2>
+                    <p id="qvPrice" class="font-display text-2xl font-black text-brand"></p>
+                    <p id="qvDescription" class="text-sm text-slate-600 leading-relaxed"></p>
+
+                    <div class="pt-3 border-t border-slate-100">
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700">Chọn kích cỡ EU</span>
+                            <span class="text-xs text-slate-500">Đổi size miễn phí 7 ngày</span>
+                        </div>
+                        <div id="qvSizeList" class="flex flex-wrap gap-2"></div>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-2xl p-3.5 text-xs text-slate-600 space-y-1 border border-slate-200/70">
+                        <p><strong class="text-slate-800">Tình trạng:</strong> Brand-New 100% Fullbox chính hãng</p>
+                        <p><strong class="text-slate-800">Phụ kiện:</strong> Hộp nguyên bản, giấy gói &amp; dây giày đi kèm (nếu có)</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 pt-2">
+                    <button
+                        type="button"
+                        onclick="addSelectedSizeToCart()"
+                        class="flex-1 py-3.5 px-6 rounded-full bg-brand hover:bg-brand-hover text-white font-extrabold text-sm transition-colors shadow-glow flex items-center justify-center gap-2"
+                    >
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                        <span>Thêm vào giỏ hàng</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 8. CART DRAWER (RIGHT) ==================== -->
+    <div id="cartBackdrop" onclick="toggleCartDrawer(false)" class="fixed inset-0 z-50 bg-slate-950/55 backdrop-blur-xs hidden"></div>
+    <aside
+        id="cartDrawer"
+        aria-label="Giỏ hàng"
+        class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-elevated border-l border-slate-200 translate-x-full drawer-transition flex flex-col"
+    >
+        <div class="px-6 py-5 border-b border-slate-200 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-brand-light text-brand flex items-center justify-center">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h2 class="font-display text-base font-black text-slate-950">Giỏ Hàng Của Bạn</h2>
+                    <p id="cartItemSummary" class="text-xs text-slate-500">0 sản phẩm</p>
+                </div>
+            </div>
+            <button
+                type="button"
+                onclick="toggleCartDrawer(false)"
+                aria-label="Đóng giỏ hàng"
+                class="p-2 rounded-full text-slate-500 hover:text-slate-950 hover:bg-slate-100 transition-colors"
+            >
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+        <!-- Cart Footer -->
+        <div class="p-6 border-t border-slate-200 bg-slate-50 space-y-4 shrink-0">
+            <div id="cartShippingNotice" class="rounded-2xl px-3.5 py-2.5 text-xs border bg-amber-50/90 border-amber-200 text-amber-800 flex items-center justify-between gap-2">
+                <span id="cartShippingNoticeText" class="font-semibold">Vui lòng bổ sung Họ tên, SĐT &amp; Địa chỉ khi đặt hàng.</span>
+                <button type="button" onclick="openShippingModal(false)" class="font-extrabold text-brand hover:underline shrink-0">Cập nhật</button>
+            </div>
+
+            <div class="space-y-1.5 text-sm">
+                <div class="flex items-center justify-between text-slate-600">
+                    <span>Phí vận chuyển</span>
+                    <span class="font-bold text-emerald-600">Miễn phí toàn quốc</span>
+                </div>
+                <div class="flex items-center justify-between text-base font-black text-slate-950 pt-2 border-t border-slate-200">
+                    <span>Tổng cộng</span>
+                    <span id="cartTotalPrice" class="font-display text-xl text-brand">0₫</span>
+                </div>
+            </div>
+
+            <button
+                id="checkoutBtn"
+                type="button"
+                onclick="checkoutOrder()"
+                class="w-full py-3.5 rounded-full bg-slate-950 hover:bg-brand disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-extrabold text-sm transition-colors shadow-sm flex items-center justify-center gap-2"
+            >
+                <span id="checkoutBtnLabel">Đặt hàng ngay</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== 8B. TRANG THÔNG TIN GIAO HÀNG MODAL ==================== -->
+    <div id="shippingModal" onclick="handleBackdropClose(event, 'shippingModal', closeShippingModal)" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="modal-fade bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-elevated border border-slate-200 relative">
+            <button
+                type="button"
+                onclick="closeShippingModal()"
+                aria-label="Đóng trang thông tin giao hàng"
+                class="absolute top-4 right-4 p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors"
+            >
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="p-6 sm:p-7 pb-0">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-light text-brand text-[11px] font-extrabold uppercase tracking-wider">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                    <span>Trang Thông Tin Giao Hàng</span>
+                </div>
+                <h2 class="font-display text-2xl font-black text-slate-950 mt-2">Thông Tin Nhận Hàng</h2>
+                <p id="shippingModalSubtitle" class="text-xs text-slate-500 mt-1">
+                    Nhập đầy đủ Họ và tên, Số điện thoại và Địa chỉ nhận hàng để Bụi Store giao đơn chính hãng đến bạn.
+                </p>
+
+                <div id="shippingAlertBanner" class="hidden mt-4 px-4 py-3 rounded-2xl bg-amber-50 border border-amber-200 text-xs font-bold text-amber-800">
+                    Bạn chưa hoàn thiện thông tin giao hàng. Vui lòng điền đầy đủ Họ tên, Số điện thoại và Địa chỉ để tiếp tục đặt hàng!
+                </div>
+            </div>
+
+            <form id="shippingInfoForm" onsubmit="handleShippingSubmit(event)" class="p-6 sm:p-7 pt-5 space-y-4">
+                <div id="shippingErrorMsg" class="hidden px-3.5 py-2.5 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-600"></div>
+
+                <div>
+                    <label for="shippingFullName" class="block text-xs font-bold text-slate-700 mb-1.5">Họ và tên <span class="text-rose-500">*</span></label>
+                    <input
+                        id="shippingFullName"
+                        type="text"
+                        placeholder="Ví dụ: Nguyễn Minh Khang"
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                    >
+                </div>
+
+                <div>
+                    <label for="shippingPhone" class="block text-xs font-bold text-slate-700 mb-1.5">Số điện thoại <span class="text-rose-500">*</span></label>
+                    <input
+                        id="shippingPhone"
+                        type="tel"
+                        placeholder="Ví dụ: 0365798265"
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                    >
+                </div>
+
+                <div>
+                    <label for="shippingAddress" class="block text-xs font-bold text-slate-700 mb-1.5">Địa chỉ nhận hàng <span class="text-rose-500">*</span></label>
+                    <textarea
+                        id="shippingAddress"
+                        rows="3"
+                        placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố..."
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand resize-none"
+                    ></textarea>
+                </div>
+
+                <div class="flex items-center gap-3 pt-2">
+                    <button
+                        type="button"
+                        onclick="closeShippingModal()"
+                        class="flex-1 py-3 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition-colors"
+                    >
+                        Hủy
+                    </button>
+                    <button
+                        id="saveShippingBtn"
+                        type="submit"
+                        class="flex-[1.7] py-3 rounded-full bg-brand hover:bg-brand-hover text-white font-extrabold text-sm transition-colors shadow-glow"
+                    >
+                        Lưu thông tin giao hàng
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== 9A. AUTH MODAL (LOGIN / REGISTER 2 TABS) ==================== -->
+    <div id="authModal" onclick="handleBackdropClose(event, 'authModal', closeAuthModal)" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="modal-fade bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-elevated border border-slate-200 relative">
+            <button
+                type="button"
+                onclick="closeAuthModal()"
+                aria-label="Đóng đăng nhập"
+                class="absolute top-4 right-4 p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors"
+            >
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="p-6 sm:p-7 pb-0">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-brand">Bụi Store Member</p>
+                <h2 class="font-display text-2xl font-black text-slate-950 mt-1">Tài Khoản Bụi Store</h2>
+                <p class="text-xs text-slate-500 mt-1">Đăng nhập hoặc đăng ký để lưu lịch sử đơn hàng &amp; nhận ưu đãi drop sớm.</p>
+
+                <!-- 2 Tabs -->
+                <div class="grid grid-cols-2 gap-1.5 p-1 rounded-2xl bg-slate-100 mt-5">
+                    <button
+                        id="tabLoginBtn"
+                        type="button"
+                        onclick="switchAuthTab('login')"
+                        class="py-2.5 rounded-xl text-sm font-extrabold bg-white text-slate-950 shadow-xs transition-all"
+                    >
+                        Đăng nhập
+                    </button>
+                    <button
+                        id="tabRegisterBtn"
+                        type="button"
+                        onclick="switchAuthTab('register')"
+                        class="py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-950 transition-all"
+                    >
+                        Đăng ký
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-7 pt-5">
+                <!-- Error Box -->
+                <div id="authErrorMsg" class="hidden mb-4 px-3.5 py-2.5 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-600"></div>
+
+                <!-- Login Form -->
+                <form id="loginForm" onsubmit="handleLoginSubmit(event)" class="space-y-4">
+                    <div>
+                        <label for="loginEmail" class="block text-xs font-bold text-slate-700 mb-1.5">Email</label>
+                        <input
+                            id="loginEmail"
+                            type="email"
+                            placeholder="ban@buistore.vn"
+                            class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="loginPassword" class="block text-xs font-bold text-slate-700 mb-1.5">Mật khẩu</label>
+                        <div class="relative">
+                            <input
+                                id="loginPassword"
+                                type="password"
+                                placeholder="••••••••"
+                                class="w-full px-4 py-2.5 pr-11 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                            >
+                            <button type="button" onclick="togglePasswordVisibility('loginPassword', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700">
+                                <i data-lucide="eye" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-xs">
+                        <label class="inline-flex items-center gap-2 font-semibold text-slate-600 cursor-pointer">
+                            <input id="rememberMeCheckbox" type="checkbox" checked class="accent-brand w-4 h-4 rounded">
+                            <span>Ghi nhớ đăng nhập</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 rounded-full bg-brand hover:bg-brand-hover text-white font-extrabold text-sm transition-colors shadow-glow">
+                        Đăng nhập
+                    </button>
+                </form>
+
+                <!-- Register Form -->
+                <form id="registerForm" onsubmit="handleRegisterSubmit(event)" class="hidden space-y-4">
+                    <div>
+                        <label for="registerName" class="block text-xs font-bold text-slate-700 mb-1.5">Họ và tên</label>
+                        <input
+                            id="registerName"
+                            type="text"
+                            placeholder="Nguyễn Minh Khang"
+                            class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="registerEmail" class="block text-xs font-bold text-slate-700 mb-1.5">Email</label>
+                        <input
+                            id="registerEmail"
+                            type="email"
+                            placeholder="khang.nguyen@buistore.vn"
+                            class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="registerPassword" class="block text-xs font-bold text-slate-700 mb-1.5">Mật khẩu (tối thiểu 6 ký tự)</label>
+                        <div class="relative">
+                            <input
+                                id="registerPassword"
+                                type="password"
+                                placeholder="Tạo mật khẩu"
+                                class="w-full px-4 py-2.5 pr-11 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                            >
+                            <button type="button" onclick="togglePasswordVisibility('registerPassword', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700">
+                                <i data-lucide="eye" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="registerConfirmPassword" class="block text-xs font-bold text-slate-700 mb-1.5">Xác nhận mật khẩu</label>
+                        <input
+                            id="registerConfirmPassword"
+                            type="password"
+                            placeholder="Nhập lại mật khẩu"
+                            class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:bg-white focus:outline-none focus:border-brand"
+                        >
+                    </div>
+
+                    <button type="submit" class="w-full py-3 rounded-full bg-slate-950 hover:bg-brand text-white font-extrabold text-sm transition-colors">
+                        Tạo tài khoản Bụi Store
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 9B. ORDER HISTORY MODAL ==================== -->
+    <div id="ordersModal" onclick="handleBackdropClose(event, 'ordersModal', closeOrdersModal)" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="modal-fade bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden shadow-elevated border border-slate-200">
+            <div class="px-6 py-5 border-b border-slate-200 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-brand-light text-brand flex items-center justify-center">
+                        <i data-lucide="package" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-display text-lg font-black text-slate-950">Lịch Sử Đơn Hàng</h2>
+                        <p class="text-xs text-slate-500">Các đơn hàng chính hãng đã đặt tại buistore.vn</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeOrdersModal()" class="p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="ordersListContainer" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+        </div>
+    </div>
+
+    <!-- ==================== 10. AI CHATBOT: TRỢ LÝ BỤI STORE ==================== -->
+    <div class="fixed bottom-6 right-6 z-40">
+        <!-- Floating Chat Button -->
+        <button
+            id="chatToggleBtn"
+            type="button"
+            onclick="toggleChatWindow()"
+            aria-label="Mở Trợ lý Bụi Store"
+            class="w-14 h-14 rounded-full bg-slate-950 hover:bg-brand text-white shadow-elevated flex items-center justify-center transition-all relative group"
+        >
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+            <span class="w-3.5 h-3.5 rounded-full bg-brand group-hover:bg-white border-2 border-white absolute top-0.5 right-0.5"></span>
+        </button>
+
+        <!-- Chat Popup Window -->
+        <div
+            id="chatPopup"
+            class="hidden fixed sm:absolute bottom-24 sm:bottom-16 right-4 sm:right-0 left-4 sm:left-auto sm:w-[390px] h-[540px] max-h-[80vh] bg-white rounded-3xl shadow-elevated border border-slate-200 flex flex-col overflow-hidden"
+        >
+            <!-- Chat Header -->
+            <div class="px-5 py-4 bg-slate-950 text-white flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-brand text-white flex items-center justify-center font-display font-black text-base">
+                        AI
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <h3 class="font-display text-sm font-black">Trợ lý Bụi Store</h3>
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                        </div>
+                        <p class="text-[11px] text-slate-300">Tư vấn size • Giày chính hãng • buistore.vn</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-1">
+                    <button
+                        type="button"
+                        onclick="clearChatHistory()"
+                        title="Xóa lịch sử trò chuyện"
+                        class="p-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+                    >
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                    </button>
+                    <button
+                        type="button"
+                        onclick="toggleChatWindow(false)"
+                        aria-label="Đóng chat"
+                        class="p-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+                    >
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chatMessagesContainer" class="flex-1 overflow-y-auto p-4 space-y-3.5 bg-slate-50/80"></div>
+
+            <!-- Quick Replies -->
+            <div id="chatQuickReplies" class="px-4 py-2.5 bg-white border-t border-slate-100 flex items-center gap-2 overflow-x-auto shrink-0">
+                <button type="button" onclick="sendQuickPrompt('Tư vấn chọn size giày Jordan và Nike giúp mình')" class="px-3 py-1.5 rounded-full bg-brand-light hover:bg-brand text-brand hover:text-white text-xs font-bold whitespace-nowrap transition-colors">
+                    Tư vấn chọn size
+                </button>
+                <button type="button" onclick="sendQuickPrompt('Cho mình xem các mẫu Limited Edition đang có tại Bụi Store')" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold whitespace-nowrap transition-colors">
+                    Mẫu Limited Edition
+                </button>
+                <button type="button" onclick="sendQuickPrompt('Chính sách đổi trả và kiểm định hàng chính hãng như thế nào?')" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold whitespace-nowrap transition-colors">
+                    Đổi trả &amp; Auth
+                </button>
+            </div>
+
+            <!-- Chat Input -->
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2 shrink-0">
+                <input
+                    id="chatInput"
+                    type="text"
+                    placeholder="Hỏi Trợ lý Bụi Store..."
+                    class="flex-1 px-4 py-2.5 rounded-full bg-slate-100 border border-slate-200 text-sm font-medium text-slate-900 focus:bg-white focus:outline-none focus:border-brand"
+                >
+                <button
+                    type="submit"
+                    aria-label="Gửi tin nhắn"
+                    class="w-10 h-10 rounded-full bg-brand hover:bg-brand-hover text-white flex items-center justify-center transition-colors shrink-0"
+                >
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div
+        id="toastBanner"
+        class="fixed top-20 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-slate-950 text-white text-sm font-bold shadow-elevated border border-slate-800"
+    >
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-brand shrink-0"></i>
+        <span id="toastMessage">Đã cập nhật</span>
+    </div>
+
+    <!-- ==================== 11. WIDE 4-COLUMN FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-8">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+            <!-- Column 1: Brand -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center font-display font-black text-lg">
+                        B
+                    </div>
+                    <div>
+                        <p class="font-display font-black text-lg text-white">BỤI STORE</p>
+                        <p class="text-xs text-brand font-semibold">buistore.vn</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Hệ thống phân phối sneaker chính hãng Brand-New 100% Fullbox và các phiên bản Limited Edition tuyển chọn dành cho cộng đồng yêu giày Việt Nam.
+                </p>
+            </div>
+
+            <!-- Column 2: Categories -->
+            <div>
+                <h4 class="font-display text-sm font-extrabold uppercase tracking-wider text-white mb-4">Danh Mục Giày</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#catalog" onclick="setCategoryFilter('all')" class="hover:text-brand transition-colors">Tất cả sản phẩm</a></li>
+                    <li><a href="#catalog" onclick="setCategoryFilter('new')" class="hover:text-brand transition-colors">Hàng Mới Về (New Arrivals)</a></li>
+                    <li><a href="#catalog" onclick="setCategoryFilter('bestseller')" class="hover:text-brand transition-colors">Mẫu Bán Chạy Nhất</a></li>
+                    <li><a href="#catalog" onclick="setCategoryFilter('limited')" class="hover:text-brand transition-colors">Limited Edition</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Policies -->
+            <div>
+                <h4 class="font-display text-sm font-extrabold uppercase tracking-wider text-white mb-4">Chính Sách &amp; Cam Kết</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#catalog" class="hover:text-brand transition-colors">Cam kết 100% Chính Hãng Fullbox</a></li>
+                    <li><a href="#catalog" class="hover:text-brand transition-colors">Chính sách đổi size trong 7 ngày</a></li>
+                    <li><a href="#catalog" class="hover:text-brand transition-colors">Vận chuyển &amp; kiểm tra hàng</a></li>
+                    <li><a href="#catalog" class="hover:text-brand transition-colors">Bảo mật thông tin khách hàng</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Store Info -->
+            <div class="space-y-3 text-sm">
+                <h4 class="font-display text-sm font-extrabold uppercase tracking-wider text-white mb-4">Liên Hệ Bụi Store</h4>
+                <p class="flex items-start gap-2.5 text-slate-400">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-brand shrink-0 mt-0.5"></i>
+                    <span>148 Nguyễn Trãi, Quận 1, TP. Hồ Chí Minh</span>
+                </p>
+                <p class="flex items-center gap-2.5 text-slate-400">
+                    <i data-lucide="phone" class="w-4 h-4 text-brand shrink-0"></i>
+                    <span>Hotline: <a href="tel:0365798265" class="text-white hover:text-brand font-bold transition-colors">0365798265</a> (8:30 – 22:00)</span>
+                </p>
+                <p class="flex items-center gap-2.5 text-slate-400">
+                    <i data-lucide="globe" class="w-4 h-4 text-brand shrink-0"></i>
+                    <span>Website: <strong class="text-white">buistore.vn</strong></span>
+                </p>
+            </div>
+        </div>
+
+        <div class="border-t border-slate-800/90">
+            <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+                <p>© 2026 Bụi Store (buistore.vn). Tất cả quyền được bảo lưu.</p>
+                <p>Brand-New 100% Fullbox • Authentic Footwear</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== APPLICATION JAVASCRIPT ==================== -->
+    <script>
+        // --- 1. PRODUCT DATA (12 Brand-New 100% Fullbox Sneakers) ---
+        const PRODUCTS = [
+            {
+                id: 1,
+                name: "Air Jordan 1 Retro High OG 'Chicago Lost & Found'",
+                brand: "Jordan",
+                category: "limited",
+                statusLabel: "Limited Edition",
+                price: 5450000,
+                newestOrder: 1,
+                sizes: ["38", "39", "40", "41", "42", "43", "44"],
+                image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=80",
+                description: "Phiên bản kỷ niệm di sản bóng rổ 1985 với chất liệu da cao cấp, hộp vintage đặc trưng và trọn bộ dây giày thay thế chính hãng."
+            },
+            {
+                id: 2,
+                name: "Nike Dunk Low Retro 'Panda White Black'",
+                brand: "Nike",
+                category: "bestseller",
+                statusLabel: "Bán Chạy",
+                price: 2350000,
+                newestOrder: 6,
+                sizes: ["36", "37", "38", "39", "40", "41", "42", "43"],
+                image: "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=900&q=80",
+                description: "Phối màu đen trắng kinh điển dễ phối mọi outfit streetwear, đệm êm ái và form dáng gọn gàng cho cả nam lẫn nữ."
+            },
+            {
+                id: 3,
+                name: "Adidas Samba OG 'Cloud White Core Black'",
+                brand: "Adidas",
+                category: "bestseller",
+                statusLabel: "Bán Chạy",
+                price: 2690000,
+                newestOrder: 4,
+                sizes: ["36", "37", "38", "39", "40", "41", "42", "43"],
+                image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+                description: "Biểu tượng terrace sneaker với thân da mềm mại, mũi da lộn đặc trưng và đế cao su gum bền bỉ."
+            },
+            {
+                id: 4,
+                name: "New Balance 530 'White Silver Navy'",
+                brand: "New Balance",
+                category: "new",
+                statusLabel: "Mới Về",
+                price: 2490000,
+                newestOrder: 2,
+                sizes: ["36", "37", "38", "39", "40", "41", "42"],
+                image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=900&q=80",
+                description: "Thiết kế retro runner thoáng khí với lớp lưới mesh nhẹ nhàng và đệm ABZORB êm chân suốt ngày dài di chuyển."
+            },
+            {
+                id: 5,
+                name: "Air Jordan 4 Retro 'Military Blue Industrial'",
+                brand: "Jordan",
+                category: "limited",
+                statusLabel: "Limited Edition",
+                price: 6150000,
+                newestOrder: 3,
+                sizes: ["39", "40", "41", "42", "43", "44"],
+                image: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?auto=format&fit=crop&w=900&q=80",
+                description: "Siêu phẩm Jordan 4 với tông trắng xanh công nghiệp sắc nét, lưới hông đặc trưng và bộ đệm Air nhìn thấy được."
+            },
+            {
+                id: 6,
+                name: "Nike Air Force 1 '07 Triple White",
+                brand: "Nike",
+                category: "bestseller",
+                statusLabel: "Bán Chạy",
+                price: 2590000,
+                newestOrder: 9,
+                sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
+                image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+                description: "Đôi giày trắng toàn tập quốc dân không bao giờ lỗi mốt, dễ vệ sinh và phù hợp mọi phong cách từ tối giản đến cá tính."
+            },
+            {
+                id: 7,
+                name: "New Balance 2002R 'Protection Pack Rain Cloud'",
+                brand: "New Balance",
+                category: "limited",
+                statusLabel: "Limited Edition",
+                price: 4650000,
+                newestOrder: 5,
+                sizes: ["38", "39", "40", "41", "42", "43"],
+                image: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80",
+                description: "Các mảng da lộn cắt lớp bất đối xứng độc đáo kết hợp công nghệ đệm N-ergy & Stability Web đỉnh cao."
+            },
+            {
+                id: 8,
+                name: "Adidas Campus 00s 'Core Black Footwear White'",
+                brand: "Adidas",
+                category: "new",
+                statusLabel: "Mới Về",
+                price: 2850000,
+                newestOrder: 7,
+                sizes: ["37", "38", "39", "40", "41", "42", "43"],
+                image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=80",
+                description: "Dáng giày skate thập niên 2000 bản to cá tính với dây bản dày và chất liệu da lộn cao cấp nguyên hộp."
+            },
+            {
+                id: 9,
+                name: "Converse Chuck 70 Hi 'Parchment Egret'",
+                brand: "Converse",
+                category: "bestseller",
+                statusLabel: "Bán Chạy",
+                price: 1890000,
+                newestOrder: 10,
+                sizes: ["36", "37", "38", "39", "40", "41", "42", "43"],
+                image: "https://images.unsplash.com/photo-1607522370275-f14237abe5af?auto=format&fit=crop&w=900&q=80",
+                description: "Phiên bản Chuck 70 cao cấp với vải canvas dày dặn, viền đế bóng ngà và lót Ortholite êm ái hơn bản thường."
+            },
+            {
+                id: 10,
+                name: "Nike Air Max 1 '86 OG Big Bubble Royal'",
+                brand: "Nike",
+                category: "new",
+                statusLabel: "Mới Về",
+                price: 3890000,
+                newestOrder: 8,
+                sizes: ["39", "40", "41", "42", "43", "44"],
+                image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=80",
+                description: "Tái hiện cửa sổ đệm khí Big Bubble nguyên bản năm 1986, mang đậm dấu ấn lịch sử chạy bộ của Nike."
+            },
+            {
+                id: 11,
+                name: "Converse Run Star Hike High 'Black White Gum'",
+                brand: "Converse",
+                category: "new",
+                statusLabel: "Mới Về",
+                price: 1990000,
+                newestOrder: 11,
+                sizes: ["36", "37", "38", "39", "40", "41"],
+                image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80",
+                description: "Đế platform răng cưa ấn tượng giúp tôn dáng khéo léo, giữ trọn nét cổ điển của dòng Chuck Taylor."
+            },
+            {
+                id: 12,
+                name: "Air Jordan 1 Low OG 'Olive Travis Vibe'",
+                brand: "Jordan",
+                category: "limited",
+                statusLabel: "Limited Edition",
+                price: 4390000,
+                newestOrder: 12,
+                sizes: ["38", "39", "40", "41", "42", "43", "44"],
+                image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=80",
+                description: "Phối màu xanh olive trầm ấm kết hợp da nhám cao cấp, dễ dàng tạo điểm nhấn nổi bật cho trang phục hằng ngày."
+            }
+        ];
+
+        const BRANDS = ["Jordan", "Nike", "Adidas", "New Balance", "Converse"];
+        const SIZES = ["36", "37", "38", "39", "40", "41", "42", "43", "44"];
+
+        // --- 2. APPLICATION STATE ---
+        const filterState = {
+            category: "all",
+            brands: [],
+            price: "all",
+            size: null,
+            search: ""
+        };
+
+        let cart = loadJSON("buistore_cart", []);
+        let currentUser = loadJSON("buistore_current_user", null);
+        let registeredUsers = loadJSON("buistore_users", []);
+        let orders = loadJSON("buistore_orders", []);
+        let shippingProfile = loadJSON("buistore_shipping_profile", {
+            fullName: "",
+            phone: "",
+            address: ""
+        });
+        let chatHistory = loadJSON("buistore_chat_history", [
+            {
+                role: "assistant",
+                text: "Chào bạn! Mình là Trợ lý Bụi Store (buistore.vn, Hotline: 0365798265). Mình có thể giúp bạn tư vấn size giày, tìm mẫu Limited Edition hoặc giải đáp chính sách đổi trả 7 ngày."
+            }
+        ]);
+
+        let quickViewProductId = null;
+        let selectedQuickViewSize = null;
+        let isChatLoading = false;
+        let isOrderCompletedState = false;
+        let pendingOrderAfterShipping = false;
+        let orderStatusResetTimer = null;
+
+        // --- 3. SAFE STORAGE & FORMATTING HELPERS ---
+        function loadJSON(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                return raw ? JSON.parse(raw) : fallback;
+            } catch (err) {
+                return fallback;
+            }
+        }
+
+        function saveJSON(key, value) {
+            try {
+                localStorage.setItem(key, JSON.stringify(value));
+            } catch (err) {
+                // Ignore storage quota errors safely
+            }
+        }
+
+        function formatVND(amount) {
+            return Number(amount || 0).toLocaleString("vi-VN") + "₫";
+        }
+
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function handleImageFallback(imgEl, label) {
+            if (!imgEl || imgEl.dataset.fallbackApplied) return;
+            imgEl.dataset.fallbackApplied = "true";
+            const safeText = encodeURIComponent(label || "Bụi Store");
+            imgEl.src = `https://placehold.co/800x800/f1f5f9/0f172a?text=${safeText}`;
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById("toastBanner");
+            const msgEl = document.getElementById("toastMessage");
+            if (!toast || !msgEl) return;
+            msgEl.textContent = message;
+            toast.classList.remove("hidden");
+            toast.classList.add("flex");
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                toast.classList.add("hidden");
+                toast.classList.remove("flex");
+            }, 2600);
+        }
+
+        function handleBackdropClose(event, modalId, closeFn) {
+            if (event.target && event.target.id === modalId) {
+                closeFn();
+            }
+        }
+
+        // --- 4. FILTER DRAWER & FILTER LOGIC ---
+        function toggleFilterDrawer(open) {
+            const backdrop = document.getElementById("filterBackdrop");
+            const drawer = document.getElementById("filterDrawer");
+            if (!backdrop || !drawer) return;
+
+            if (open) {
+                backdrop.classList.remove("hidden");
+                requestAnimationFrame(() => {
+                    drawer.classList.remove("-translate-x-full");
+                });
+            } else {
+                drawer.classList.add("-translate-x-full");
+                backdrop.classList.add("hidden");
+            }
+        }
+
+        function initFilterControls() {
+            const brandBox = document.getElementById("drawerBrands");
+            if (brandBox) {
+                brandBox.innerHTML = BRANDS.map(brand => `
+                    <label class="flex items-center justify-between text-sm font-medium text-slate-700 cursor-pointer hover:text-brand">
+                        <span class="flex items-center gap-2.5">
+                            <input
+                                type="checkbox"
+                                value="${escapeHTML(brand)}"
+                                onchange="toggleBrandFilter('${escapeHTML(brand)}')"
+                                class="brand-checkbox accent-brand w-4 h-4 rounded"
+                            >
+                            <span>${escapeHTML(brand)}</span>
+                        </span>
+                        <span class="text-xs text-slate-400 font-semibold">${PRODUCTS.filter(p => p.brand === brand).length}</span>
+                    </label>
+                `).join("");
+            }
+
+            const sizeBox = document.getElementById("drawerSizes");
+            if (sizeBox) {
+                sizeBox.innerHTML = SIZES.map(size => `
+                    <button
+                        type="button"
+                        data-filter-size="${size}"
+                        onclick="toggleSizeFilter('${size}')"
+                        class="drawer-size-btn py-2 rounded-xl border border-slate-200 text-xs font-extrabold text-slate-700 hover:border-brand hover:text-brand transition-colors"
+                    >
+                        ${size}
+                    </button>
+                `).join("");
+            }
+
+            updateCategoryCounts();
+        }
+
+        function updateCategoryCounts() {
+            const setText = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = val;
+            };
+            setText("catCountAll", PRODUCTS.length);
+            setText("catCountNew", PRODUCTS.filter(p => p.category === "new").length);
+            setText("catCountBestseller", PRODUCTS.filter(p => p.category === "bestseller").length);
+            setText("catCountLimited", PRODUCTS.filter(p => p.category === "limited").length);
+        }
+
+        function syncFilterUI() {
+            // Header quick category buttons
+            document.querySelectorAll(".nav-cat-btn").forEach(btn => {
+                const active = btn.dataset.navCat === filterState.category;
+                btn.className = active
+                    ? "nav-cat-btn px-3.5 py-2 rounded-full text-sm font-bold bg-slate-950 text-white transition-colors"
+                    : "nav-cat-btn px-3.5 py-2 rounded-full text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-950 transition-colors";
+            });
+
+            // Drawer category buttons
+            document.querySelectorAll(".drawer-cat-btn").forEach(btn => {
+                const active = btn.dataset.filterCat === filterState.category;
+                btn.className = active
+                    ? "drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold bg-slate-950 text-white transition-colors"
+                    : "drawer-cat-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors";
+            });
+
+            // Brand checkboxes
+            document.querySelectorAll(".brand-checkbox").forEach(cb => {
+                cb.checked = filterState.brands.includes(cb.value);
+            });
+
+            // Price radio
+            document.querySelectorAll('input[name="priceRange"]').forEach(radio => {
+                radio.checked = radio.value === filterState.price;
+            });
+
+            // Size buttons
+            document.querySelectorAll(".drawer-size-btn").forEach(btn => {
+                const active = btn.dataset.filterSize === filterState.size;
+                btn.className = active
+                    ? "drawer-size-btn py-2 rounded-xl border border-brand bg-brand text-white text-xs font-extrabold transition-colors"
+                    : "drawer-size-btn py-2 rounded-xl border border-slate-200 text-xs font-extrabold text-slate-700 hover:border-brand hover:text-brand transition-colors";
+            });
+        }
+
+        function setCategoryFilter(cat) {
+            filterState.category = cat;
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function toggleBrandFilter(brand) {
+            const idx = filterState.brands.indexOf(brand);
+            if (idx >= 0) {
+                filterState.brands.splice(idx, 1);
+            } else {
+                filterState.brands.push(brand);
+            }
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function removeBrandFilter(brand) {
+            filterState.brands = filterState.brands.filter(b => b !== brand);
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function setPriceFilter(priceRange) {
+            filterState.price = priceRange;
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function toggleSizeFilter(size) {
+            filterState.size = filterState.size === size ? null : size;
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function handleSearchInput(val) {
+            filterState.search = val.trim().toLowerCase();
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (clearBtn) {
+                clearBtn.classList.toggle("hidden", !filterState.search);
+            }
+            renderProducts();
+            renderSearchDropdown();
+        }
+
+        function handleSearchFocus() {
+            const rawVal = (document.getElementById("searchInput")?.value || "").trim();
+            if (rawVal.length > 0) {
+                renderSearchDropdown();
+            }
+        }
+
+        function handleSearchKeydown(event) {
+            if (event.key === "Enter") {
+                const rawVal = (document.getElementById("searchInput")?.value || "").trim();
+                if (!rawVal) return;
+                event.preventDefault();
+                viewAllSearchResults();
+            }
+        }
+
+        function hideSearchDropdown() {
+            const dropdown = document.getElementById("searchDropdown");
+            if (dropdown) dropdown.classList.add("hidden");
+        }
+
+        function selectSearchSuggestion(productId) {
+            hideSearchDropdown();
+            openQuickView(productId);
+        }
+
+        function viewAllSearchResults() {
+            hideSearchDropdown();
+            const catalogEl = document.getElementById("catalog");
+            if (catalogEl) {
+                catalogEl.scrollIntoView({ behavior: "smooth" });
+            }
+        }
+
+        function renderSearchDropdown() {
+            const dropdown = document.getElementById("searchDropdown");
+            const queryLabel = document.getElementById("searchDropdownQueryLabel");
+            const countLabel = document.getElementById("searchDropdownCountLabel");
+            const resultsBox = document.getElementById("searchDropdownResults");
+            const footerBox = document.getElementById("searchDropdownFooter");
+            if (!dropdown || !queryLabel || !countLabel || !resultsBox || !footerBox) return;
+
+            const rawQuery = (document.getElementById("searchInput")?.value || "").trim();
+            if (!rawQuery) {
+                dropdown.classList.add("hidden");
+                return;
+            }
+
+            const qLower = rawQuery.toLowerCase();
+            const matches = PRODUCTS.filter(item => {
+                const haystack = `${item.name} ${item.brand} ${item.statusLabel}`.toLowerCase();
+                return haystack.includes(qLower);
+            });
+
+            queryLabel.textContent = `Từ khóa: "${rawQuery}"`;
+            countLabel.textContent = `${matches.length} mẫu phù hợp`;
+
+            if (matches.length === 0) {
+                resultsBox.innerHTML = `
+                    <div class="p-6 text-center space-y-1">
+                        <p class="text-sm font-extrabold text-slate-800">Không tìm thấy mẫu khớp "${escapeHTML(rawQuery)}"</p>
+                        <p class="text-xs text-slate-500">Thử tìm Jordan, Dunk Low, Samba, New Balance hoặc Converse.</p>
+                    </div>
+                `;
+                footerBox.classList.add("hidden");
+                dropdown.classList.remove("hidden");
+                lucide.createIcons();
+                return;
+            }
+
+            const previewList = matches.slice(0, 6);
+            resultsBox.innerHTML = previewList.map(item => `
+                <button
+                    type="button"
+                    onclick="selectSearchSuggestion(${item.id})"
+                    class="w-full p-3 text-left hover:bg-brand-light/50 transition-colors flex items-center gap-3 group"
+                >
+                    <img
+                        src="${escapeHTML(item.image)}"
+                        alt="${escapeHTML(item.name)}"
+                        onerror="handleImageFallback(this, '${escapeHTML(item.name)}')"
+                        class="w-12 h-12 rounded-xl object-cover bg-slate-100 border border-slate-200/80 shrink-0"
+                    >
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand">${escapeHTML(item.brand)}</span>
+                            <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${getStatusBadgeClass(item.category)}">
+                                ${escapeHTML(item.statusLabel)}
+                            </span>
+                        </div>
+                        <p class="text-sm font-extrabold text-slate-900 group-hover:text-brand truncate mt-0.5 transition-colors">
+                            ${escapeHTML(item.name)}
+                        </p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <p class="font-display text-xs sm:text-sm font-black text-slate-950">${formatVND(item.price)}</p>
+                        <span class="text-[11px] font-semibold text-slate-400 group-hover:text-brand">Xem nhanh</span>
+                    </div>
+                </button>
+            `).join("");
+
+            footerBox.classList.remove("hidden");
+            const viewAllBtn = document.getElementById("searchViewAllBtn");
+            if (viewAllBtn) {
+                viewAllBtn.innerHTML = `
+                    <span>Xem tất cả ${matches.length} kết quả tại danh mục</span>
+                    <i data-lucide="arrow-down-right" class="w-3.5 h-3.5"></i>
+                `;
+            }
+
+            dropdown.classList.remove("hidden");
+            lucide.createIcons();
+        }
+
+        function clearSearch() {
+            const input = document.getElementById("searchInput");
+            if (input) input.value = "";
+            filterState.search = "";
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (clearBtn) clearBtn.classList.add("hidden");
+            hideSearchDropdown();
+            renderProducts();
+        }
+
+        function resetAllFilters() {
+            filterState.category = "all";
+            filterState.brands = [];
+            filterState.price = "all";
+            filterState.size = null;
+            filterState.search = "";
+
+            const searchInput = document.getElementById("searchInput");
+            if (searchInput) searchInput.value = "";
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (clearBtn) clearBtn.classList.add("hidden");
+
+            const sortSelect = document.getElementById("sortSelect");
+            if (sortSelect) sortSelect.value = "featured";
+
+            syncFilterUI();
+            renderProducts();
+        }
+
+        function getFilteredProducts() {
+            const list = PRODUCTS.filter(item => {
+                if (filterState.category !== "all" && item.category !== filterState.category) {
+                    return false;
+                }
+                if (filterState.brands.length > 0 && !filterState.brands.includes(item.brand)) {
+                    return false;
+                }
+                if (filterState.size && !item.sizes.includes(filterState.size)) {
+                    return false;
+                }
+                if (filterState.price === "under2m" && item.price >= 2000000) {
+                    return false;
+                }
+                if (filterState.price === "2to4m" && (item.price < 2000000 || item.price > 4000000)) {
+                    return false;
+                }
+                if (filterState.price === "over4m" && item.price <= 4000000) {
+                    return false;
+                }
+                if (filterState.search) {
+                    const haystack = `${item.name} ${item.brand} ${item.statusLabel}`.toLowerCase();
+                    if (!haystack.includes(filterState.search)) {
+                        return false;
+                    }
+                }
+                return true;
+            });
+
+            const sortVal = document.getElementById("sortSelect")?.value || "featured";
+            if (sortVal === "price-asc") {
+                list.sort((a, b) => a.price - b.price);
+            } else if (sortVal === "price-desc") {
+                list.sort((a, b) => b.price - a.price);
+            } else if (sortVal === "newest") {
+                list.sort((a, b) => a.newestOrder - b.newestOrder);
+            } else {
+                list.sort((a, b) => a.id - b.id);
+            }
+
+            return list;
+        }
+
+        function renderActiveChips() {
+            const chips = [];
+            if (filterState.category !== "all") {
+                const catMap = { new: "Mới Về", bestseller: "Bán Chạy", limited: "Limited Edition" };
+                chips.push({ label: catMap[filterState.category], action: "setCategoryFilter('all')" });
+            }
+            filterState.brands.forEach(b => {
+                chips.push({ label: b, action: `removeBrandFilter('${escapeHTML(b)}')` });
+            });
+            if (filterState.price !== "all") {
+                const priceMap = { under2m: "Dưới 2 triệu", "2to4m": "2 – 4 triệu", over4m: "Trên 4 triệu" };
+                chips.push({ label: priceMap[filterState.price], action: "setPriceFilter('all')" });
+            }
+            if (filterState.size) {
+                chips.push({ label: `Size EU ${filterState.size}`, action: `toggleSizeFilter('${filterState.size}')` });
+            }
+            if (filterState.search) {
+                chips.push({ label: `"${filterState.search}"`, action: "clearSearch()" });
+            }
+
+            const badge = document.getElementById("filterCountBadge");
+            if (badge) {
+                if (chips.length > 0) {
+                    badge.textContent = chips.length;
+                    badge.classList.remove("hidden");
+                    badge.classList.add("inline-flex");
+                } else {
+                    badge.classList.add("hidden");
+                    badge.classList.remove("inline-flex");
+                }
+            }
+
+            const container = document.getElementById("activeFilterChips");
+            if (!container) return;
+
+            if (chips.length === 0) {
+                container.innerHTML = "";
+                return;
+            }
+
+            container.innerHTML =
+                chips.map(c => `
+                    <button
+                        type="button"
+                        onclick="${c.action}"
+                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-light text-brand border border-brand-border text-xs font-bold hover:bg-brand hover:text-white transition-colors"
+                    >
+                        <span>${escapeHTML(c.label)}</span>
+                        <i data-lucide="x" class="w-3 h-3"></i>
+                    </button>
+                `).join("") +
+                `<button type="button" onclick="resetAllFilters()" class="text-xs font-bold text-slate-500 hover:text-brand underline ml-1">Xóa tất cả</button>`;
+        }
+
+        function getStatusBadgeClass(category) {
+            if (category === "limited") {
+                return "bg-slate-950 text-brand border border-brand/40";
+            }
+            if (category === "new") {
+                return "bg-emerald-600 text-white";
+            }
+            return "bg-brand text-white";
+        }
+
+        function renderProducts() {
+            const filtered = getFilteredProducts();
+            const grid = document.getElementById("productGrid");
+            const emptyState = document.getElementById("emptyState");
+            const countLabel = document.getElementById("productCountLabel");
+            const applyBtn = document.getElementById("applyFilterBtn");
+
+            if (countLabel) {
+                countLabel.textContent = `Hiển thị ${filtered.length} sản phẩm`;
+            }
+            if (applyBtn) {
+                applyBtn.textContent = `Áp dụng bộ lọc (${filtered.length})`;
+            }
+
+            renderActiveChips();
+
+            if (!grid || !emptyState) return;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                lucide.createIcons();
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+            grid.innerHTML = filtered.map(item => {
+                const defaultSize = item.sizes[Math.floor(item.sizes.length / 2)] || item.sizes[0];
+                const previewSizes = item.sizes.slice(0, 5);
+                return `
+                    <article class="product-card bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft flex flex-col justify-between">
+                        <div>
+                            <!-- Image Container -->
+                            <div class="relative aspect-square bg-slate-100 overflow-hidden">
+                                <img
+                                    src="${escapeHTML(item.image)}"
+                                    alt="${escapeHTML(item.name)}"
+                                    loading="lazy"
+                                    onerror="handleImageFallback(this, '${escapeHTML(item.name)}')"
+                                    class="product-img w-full h-full object-cover cursor-pointer"
+                                    onclick="openQuickView(${item.id})"
+                                >
+                                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wide shadow-xs ${getStatusBadgeClass(item.category)}">
+                                    ${escapeHTML(item.statusLabel)}
+                                </span>
+                                <span class="absolute bottom-3.5 left-3.5 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[11px] font-bold text-slate-800 border border-slate-200/80">
+                                    Fullbox Auth
+                                </span>
+                            </div>
+
+                            <!-- Card Body -->
+                            <div class="p-5 space-y-2.5">
+                                <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
+                                    <span class="text-brand">${escapeHTML(item.brand)}</span>
+                                    <span>EU ${item.sizes[0]}–${item.sizes[item.sizes.length - 1]}</span>
+                                </div>
+
+                                <h3
+                                    onclick="openQuickView(${item.id})"
+                                    class="font-display text-base font-extrabold text-slate-950 hover:text-brand transition-colors line-clamp-2 cursor-pointer leading-snug min-h-[2.75rem]"
+                                >
+                                    ${escapeHTML(item.name)}
+                                </h3>
+
+                                <p class="font-display text-lg font-black text-slate-950">
+                                    ${formatVND(item.price)}
+                                </p>
+
+                                <div class="flex items-center gap-1.5 flex-wrap pt-1">
+                                    <span class="text-[11px] font-semibold text-slate-400 mr-0.5">Size:</span>
+                                    ${previewSizes.map(s => `
+                                        <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[11px] font-bold text-slate-600">${s}</span>
+                                    `).join("")}
+                                    ${item.sizes.length > 5 ? `<span class="text-[11px] font-bold text-slate-400">+${item.sizes.length - 5}</span>` : ""}
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="px-5 pb-5 pt-1 grid grid-cols-2 gap-2.5">
+                            <button
+                                type="button"
+                                onclick="openQuickView(${item.id})"
+                                class="py-2.5 px-3 rounded-full border border-slate-200 hover:border-slate-950 text-xs font-extrabold text-slate-800 hover:bg-slate-50 transition-colors flex items-center justify-center gap-1.5"
+                            >
+                                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                                <span>Xem nhanh</span>
+                            </button>
+                            <button
+                                type="button"
+                                onclick="quickAddToCart(${item.id}, '${defaultSize}')"
+                                class="py-2.5 px-3 rounded-full bg-slate-950 hover:bg-brand text-white text-xs font-extrabold transition-colors flex items-center justify-center gap-1.5"
+                            >
+                                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                                <span>Thêm nhanh</span>
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+
+            lucide.createIcons();
+        }
+
+        // --- 5. QUICK VIEW MODAL ---
+        function openQuickView(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            quickViewProductId = product.id;
+            selectedQuickViewSize = product.sizes[Math.floor(product.sizes.length / 2)] || product.sizes[0];
+
+            const imgEl = document.getElementById("qvImage");
+            if (imgEl) {
+                imgEl.dataset.fallbackApplied = "";
+                imgEl.src = product.image;
+                imgEl.alt = product.name;
+                imgEl.onerror = () => handleImageFallback(imgEl, product.name);
+            }
+
+            document.getElementById("qvBrand").textContent = product.brand;
+            const badgeEl = document.getElementById("qvStatusBadge");
+            badgeEl.textContent = product.statusLabel;
+            badgeEl.className = `px-2.5 py-0.5 rounded-full text-xs font-bold ${getStatusBadgeClass(product.category)}`;
+
+            document.getElementById("qvName").textContent = product.name;
+            document.getElementById("qvPrice").textContent = formatVND(product.price);
+            document.getElementById("qvDescription").textContent = product.description;
+
+            renderQuickViewSizes(product.sizes);
+
+            const modal = document.getElementById("quickViewModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function renderQuickViewSizes(sizes) {
+            const container = document.getElementById("qvSizeList");
+            if (!container) return;
+            container.innerHTML = sizes.map(sz => {
+                const active = sz === selectedQuickViewSize;
+                return `
+                    <button
+                        type="button"
+                        onclick="selectQuickViewSize('${sz}')"
+                        class="min-w-[46px] h-10 px-3 rounded-xl text-xs font-extrabold border transition-colors ${
+                            active
+                                ? "bg-brand border-brand text-white shadow-xs"
+                                : "bg-white border-slate-200 text-slate-700 hover:border-slate-950"
+                        }"
+                    >
+                        EU ${sz}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function selectQuickViewSize(size) {
+            selectedQuickViewSize = size;
+            const product = PRODUCTS.find(p => p.id === quickViewProductId);
+            if (product) renderQuickViewSizes(product.sizes);
+        }
+
+        function addSelectedSizeToCart() {
+            if (!quickViewProductId || !selectedQuickViewSize) return;
+            quickAddToCart(quickViewProductId, selectedQuickViewSize);
+            closeQuickView();
+            toggleCartDrawer(true);
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById("quickViewModal");
+            if (!modal) return;
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // --- 6. CART DRAWER & ORDER CHECKOUT ---
+        function toggleCartDrawer(open) {
+            const backdrop = document.getElementById("cartBackdrop");
+            const drawer = document.getElementById("cartDrawer");
+            if (!backdrop || !drawer) return;
+
+            if (open) {
+                backdrop.classList.remove("hidden");
+                requestAnimationFrame(() => {
+                    drawer.classList.remove("translate-x-full");
+                });
+            } else {
+                drawer.classList.add("translate-x-full");
+                backdrop.classList.add("hidden");
+            }
+        }
+
+        function quickAddToCart(productId, size) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            isOrderCompletedState = false;
+            clearTimeout(orderStatusResetTimer);
+
+            const chosenSize = size || product.sizes[0];
+            const existing = cart.find(item => item.id === product.id && item.size === chosenSize);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    brand: product.brand,
+                    price: product.price,
+                    image: product.image,
+                    size: chosenSize,
+                    qty: 1
+                });
+            }
+
+            saveJSON("buistore_cart", cart);
+            renderCart();
+            showToast(`Đã thêm "${product.name}" (EU ${chosenSize}) vào giỏ hàng`);
+        }
+
+        function updateCartQty(index, delta) {
+            if (!cart[index]) return;
+            isOrderCompletedState = false;
+            clearTimeout(orderStatusResetTimer);
+
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            saveJSON("buistore_cart", cart);
+            renderCart();
+        }
+
+        function removeCartItem(index) {
+            if (!cart[index]) return;
+            isOrderCompletedState = false;
+            clearTimeout(orderStatusResetTimer);
+
+            cart.splice(index, 1);
+            saveJSON("buistore_cart", cart);
+            renderCart();
+        }
+
+        function getActiveShippingProfile() {
+            const baseName = shippingProfile.fullName || (currentUser ? currentUser.name : "") || "";
+            const basePhone = shippingProfile.phone || (currentUser ? currentUser.phone : "") || "";
+            const baseAddress = shippingProfile.address || (currentUser ? currentUser.address : "") || "";
+            return {
+                fullName: baseName.trim(),
+                phone: basePhone.trim(),
+                address: baseAddress.trim()
+            };
+        }
+
+        function isValidVNPhone(phone) {
+            const digits = String(phone || "").replace(/\D/g, "");
+            return /^(03|05|07|08|09)\d{8}$/.test(digits) || /^\d{9,11}$/.test(digits);
+        }
+
+        function hasCompleteShippingInfo() {
+            const info = getActiveShippingProfile();
+            return (
+                info.fullName.length >= 2 &&
+                isValidVNPhone(info.phone) &&
+                info.address.length >= 6
+            );
+        }
+
+        function syncShippingSummaryUI() {
+            const info = getActiveShippingProfile();
+            const complete = hasCompleteShippingInfo();
+            const summaryEl = document.getElementById("dropdownUserShippingSummary");
+            if (summaryEl) {
+                if (complete) {
+                    summaryEl.textContent = `${info.phone} • ${info.address}`;
+                    summaryEl.className = "text-[11px] text-emerald-600 font-semibold mt-1 truncate";
+                } else {
+                    summaryEl.textContent = "Chưa đủ Họ tên / SĐT / Địa chỉ giao hàng";
+                    summaryEl.className = "text-[11px] text-amber-600 font-semibold mt-1 truncate";
+                }
+            }
+
+            const noticeEl = document.getElementById("cartShippingNotice");
+            const noticeTextEl = document.getElementById("cartShippingNoticeText");
+            if (noticeEl && noticeTextEl) {
+                if (complete) {
+                    noticeEl.className = "rounded-2xl px-3.5 py-2.5 text-xs border bg-emerald-50 border-emerald-200 text-emerald-800 flex items-center justify-between gap-2";
+                    noticeTextEl.textContent = `${info.fullName} (${info.phone}) • ${info.address}`;
+                } else {
+                    noticeEl.className = "rounded-2xl px-3.5 py-2.5 text-xs border bg-amber-50/90 border-amber-200 text-amber-800 flex items-center justify-between gap-2";
+                    noticeTextEl.textContent = "Chưa có đủ Họ tên, SĐT & Địa chỉ — sẽ chuyển sang trang nhập khi đặt hàng.";
+                }
+            }
+        }
+
+        function openShippingModal(fromCheckout = false) {
+            const modal = document.getElementById("shippingModal");
+            if (!modal) return;
+
+            pendingOrderAfterShipping = Boolean(fromCheckout);
+            const info = getActiveShippingProfile();
+
+            document.getElementById("shippingFullName").value = info.fullName;
+            document.getElementById("shippingPhone").value = info.phone;
+            document.getElementById("shippingAddress").value = info.address;
+
+            const errEl = document.getElementById("shippingErrorMsg");
+            if (errEl) {
+                errEl.textContent = "";
+                errEl.classList.add("hidden");
+            }
+
+            const alertBanner = document.getElementById("shippingAlertBanner");
+            if (alertBanner) {
+                alertBanner.classList.toggle("hidden", !fromCheckout);
+            }
+
+            const saveBtn = document.getElementById("saveShippingBtn");
+            if (saveBtn) {
+                saveBtn.textContent = fromCheckout ? "Lưu & Tiếp tục đặt hàng" : "Lưu thông tin giao hàng";
+            }
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+            setTimeout(() => document.getElementById("shippingFullName")?.focus(), 80);
+        }
+
+        function closeShippingModal() {
+            const modal = document.getElementById("shippingModal");
+            if (!modal) return;
+            pendingOrderAfterShipping = false;
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function handleShippingSubmit(event) {
+            event.preventDefault();
+            const fullName = document.getElementById("shippingFullName").value.trim();
+            const phone = document.getElementById("shippingPhone").value.trim();
+            const address = document.getElementById("shippingAddress").value.trim();
+            const errEl = document.getElementById("shippingErrorMsg");
+
+            const showShipError = (msg) => {
+                if (!errEl) return;
+                errEl.textContent = msg;
+                errEl.classList.remove("hidden");
+            };
+
+            if (fullName.length < 2) {
+                showShipError("Vui lòng nhập đầy đủ Họ và tên người nhận.");
+                return;
+            }
+            if (!isValidVNPhone(phone)) {
+                showShipError("Vui lòng nhập Số điện thoại hợp lệ (ví dụ: 0365798265).");
+                return;
+            }
+            if (address.length < 6) {
+                showShipError("Vui lòng nhập Địa chỉ nhận hàng chi tiết (ít nhất 6 ký tự).");
+                return;
+            }
+
+            shippingProfile = { fullName, phone, address };
+            saveJSON("buistore_shipping_profile", shippingProfile);
+
+            if (currentUser) {
+                currentUser = {
+                    ...currentUser,
+                    name: fullName,
+                    phone,
+                    address
+                };
+                if (currentUser.remember !== false) {
+                    saveJSON("buistore_current_user", currentUser);
+                }
+                const userIdx = registeredUsers.findIndex(u => u.email.toLowerCase() === currentUser.email.toLowerCase());
+                if (userIdx >= 0) {
+                    registeredUsers[userIdx] = {
+                        ...registeredUsers[userIdx],
+                        name: fullName,
+                        phone,
+                        address
+                    };
+                    saveJSON("buistore_users", registeredUsers);
+                }
+                updateAuthUI();
+            }
+
+            syncShippingSummaryUI();
+            const shouldPlaceNow = pendingOrderAfterShipping && cart.length > 0;
+            closeShippingModal();
+
+            if (shouldPlaceNow) {
+                executeOrderPlacement();
+            } else {
+                showToast("Đã lưu thông tin giao hàng thành công!");
+            }
+        }
+
+        function renderCart() {
+            const badge = document.getElementById("cartCountBadge");
+            const summary = document.getElementById("cartItemSummary");
+            const container = document.getElementById("cartItemsContainer");
+            const totalEl = document.getElementById("cartTotalPrice");
+            const checkoutBtn = document.getElementById("checkoutBtn");
+            const checkoutBtnLabel = document.getElementById("checkoutBtnLabel");
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+            if (badge) badge.textContent = totalQty;
+            if (summary) summary.textContent = `${totalQty} sản phẩm`;
+            if (totalEl) totalEl.textContent = formatVND(totalAmount);
+
+            syncShippingSummaryUI();
+
+            if (checkoutBtn) {
+                if (isOrderCompletedState) {
+                    checkoutBtn.disabled = false;
+                    checkoutBtn.className = "w-full py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm transition-colors shadow-sm flex items-center justify-center gap-2";
+                    if (checkoutBtnLabel) checkoutBtnLabel.textContent = "Đã đặt hàng";
+                } else {
+                    checkoutBtn.disabled = cart.length === 0;
+                    checkoutBtn.className = "w-full py-3.5 rounded-full bg-slate-950 hover:bg-brand disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-extrabold text-sm transition-colors shadow-sm flex items-center justify-center gap-2";
+                    if (checkoutBtnLabel) checkoutBtnLabel.textContent = "Đặt hàng ngay";
+                }
+            }
+
+            if (!container) return;
+
+            if (cart.length === 0) {
+                container.innerHTML = isOrderCompletedState
+                    ? `
+                        <div class="text-center py-14 px-4">
+                            <div class="w-16 h-16 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto mb-4 border border-emerald-200">
+                                <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                            </div>
+                            <h3 class="font-display text-base font-extrabold text-slate-950">Đã đặt hàng thành công</h3>
+                            <p class="text-xs text-slate-500 mt-1">Bụi Store đang chuẩn bị đơn hàng và sẽ sớm liên hệ qua số điện thoại của bạn.</p>
+                        </div>
+                    `
+                    : `
+                        <div class="text-center py-16 px-4">
+                            <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="shopping-bag" class="w-8 h-8"></i>
+                            </div>
+                            <h3 class="font-display text-base font-extrabold text-slate-900">Giỏ hàng đang trống</h3>
+                            <p class="text-xs text-slate-500 mt-1">Chọn ngay mẫu sneaker chính hãng yêu thích tại Bụi Store nhé.</p>
+                        </div>
+                    `;
+                lucide.createIcons();
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs">
+                    <img
+                        src="${escapeHTML(item.image)}"
+                        alt="${escapeHTML(item.name)}"
+                        onerror="handleImageFallback(this, '${escapeHTML(item.name)}')"
+                        class="w-20 h-20 rounded-xl object-cover bg-slate-100 shrink-0"
+                    >
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-start justify-between gap-2">
+                            <h4 class="text-sm font-extrabold text-slate-900 line-clamp-2 leading-snug">${escapeHTML(item.name)}</h4>
+                            <button type="button" onclick="removeCartItem(${idx})" aria-label="Xóa sản phẩm" class="text-slate-400 hover:text-rose-600 p-0.5">
+                                <i data-lucide="trash-2" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                        <p class="text-xs font-semibold text-slate-500 mt-0.5">${escapeHTML(item.brand)} • Size EU ${escapeHTML(item.size)}</p>
+                        <div class="flex items-center justify-between mt-2.5">
+                            <span class="font-display text-sm font-black text-brand">${formatVND(item.price * item.qty)}</span>
+                            <div class="inline-flex items-center rounded-full border border-slate-200 bg-slate-50">
+                                <button type="button" onclick="updateCartQty(${idx}, -1)" class="w-7 h-7 flex items-center justify-center text-slate-700 hover:text-brand font-bold">-</button>
+                                <span class="px-2 text-xs font-extrabold text-slate-900">${item.qty}</span>
+                                <button type="button" onclick="updateCartQty(${idx}, 1)" class="w-7 h-7 flex items-center justify-center text-slate-700 hover:text-brand font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+
+            lucide.createIcons();
+        }
+
+        function executeOrderPlacement() {
+            if (cart.length === 0) return;
+
+            const info = getActiveShippingProfile();
+            const totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const newOrder = {
+                code: "BS" + Date.now().toString().slice(-6),
+                createdAt: new Date().toLocaleString("vi-VN"),
+                customerName: info.fullName || (currentUser ? currentUser.name : "Khách hàng Bụi Store"),
+                customerPhone: info.phone,
+                customerAddress: info.address,
+                customerEmail: currentUser ? currentUser.email : "",
+                items: cart.map(i => ({ ...i })),
+                total: totalAmount,
+                status: "Đã đặt hàng • Chờ xác nhận"
+            };
+
+            orders.unshift(newOrder);
+            saveJSON("buistore_orders", orders);
+
+            cart = [];
+            saveJSON("buistore_cart", cart);
+            isOrderCompletedState = true;
+            renderCart();
+
+            clearTimeout(orderStatusResetTimer);
+            orderStatusResetTimer = setTimeout(() => {
+                isOrderCompletedState = false;
+                renderCart();
+            }, 6000);
+
+            showToast(`Đã đặt hàng thành công (${newOrder.code})! Giao tới: ${info.address}`);
+        }
+
+        function checkoutOrder() {
+            if (isOrderCompletedState && cart.length === 0) {
+                toggleCartDrawer(false);
+                return;
+            }
+            if (cart.length === 0) return;
+
+            if (!hasCompleteShippingInfo()) {
+                openShippingModal(true);
+                return;
+            }
+
+            executeOrderPlacement();
+        }
+
+        // --- 7. AUTHENTICATION & ORDER HISTORY ---
+        function openAuthModal(defaultTab = "login") {
+            const modal = document.getElementById("authModal");
+            if (!modal) return;
+            switchAuthTab(defaultTab);
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function closeAuthModal() {
+            const modal = document.getElementById("authModal");
+            if (!modal) return;
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            setAuthError("");
+        }
+
+        function switchAuthTab(tab) {
+            const loginForm = document.getElementById("loginForm");
+            const registerForm = document.getElementById("registerForm");
+            const tabLogin = document.getElementById("tabLoginBtn");
+            const tabRegister = document.getElementById("tabRegisterBtn");
+            setAuthError("");
+
+            if (tab === "register") {
+                loginForm.classList.add("hidden");
+                registerForm.classList.remove("hidden");
+                tabRegister.className = "py-2.5 rounded-xl text-sm font-extrabold bg-white text-slate-950 shadow-xs transition-all";
+                tabLogin.className = "py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-950 transition-all";
+            } else {
+                registerForm.classList.add("hidden");
+                loginForm.classList.remove("hidden");
+                tabLogin.className = "py-2.5 rounded-xl text-sm font-extrabold bg-white text-slate-950 shadow-xs transition-all";
+                tabRegister.className = "py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-950 transition-all";
+            }
+        }
+
+        function setAuthError(msg) {
+            const el = document.getElementById("authErrorMsg");
+            if (!el) return;
+            if (!msg) {
+                el.textContent = "";
+                el.classList.add("hidden");
+            } else {
+                el.textContent = msg;
+                el.classList.remove("hidden");
+            }
+        }
+
+        function togglePasswordVisibility(inputId, btnEl) {
+            const input = document.getElementById(inputId);
+            if (!input) return;
+            const isPwd = input.type === "password";
+            input.type = isPwd ? "text" : "password";
+            btnEl.innerHTML = `<i data-lucide="${isPwd ? "eye-off" : "eye"}" class="w-4 h-4"></i>`;
+            lucide.createIcons();
+        }
+
+        function handleLoginSubmit(event) {
+            event.preventDefault();
+            const email = document.getElementById("loginEmail").value.trim().toLowerCase();
+            const password = document.getElementById("loginPassword").value;
+            const remember = document.getElementById("rememberMeCheckbox").checked;
+
+            if (!email || !email.includes("@")) {
+                setAuthError("Vui lòng nhập địa chỉ email hợp lệ.");
+                return;
+            }
+            if (!password || password.length < 6) {
+                setAuthError("Mật khẩu phải có ít nhất 6 ký tự.");
+                return;
+            }
+
+            const matched = registeredUsers.find(u => u.email.toLowerCase() === email);
+            if (matched && matched.password !== password) {
+                setAuthError("Mật khẩu chưa chính xác. Vui lòng thử lại.");
+                return;
+            }
+
+            const displayName = matched
+                ? matched.name
+                : email.split("@")[0].replace(/[._-]/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+
+            const mergedPhone = (matched && matched.phone) || shippingProfile.phone || "";
+            const mergedAddress = (matched && matched.address) || shippingProfile.address || "";
+            const finalName = (matched && matched.name) || shippingProfile.fullName || displayName;
+
+            currentUser = {
+                name: finalName,
+                email: email,
+                phone: mergedPhone,
+                address: mergedAddress,
+                remember: remember
+            };
+
+            shippingProfile = {
+                fullName: finalName,
+                phone: mergedPhone,
+                address: mergedAddress
+            };
+            saveJSON("buistore_shipping_profile", shippingProfile);
+
+            if (remember) {
+                saveJSON("buistore_current_user", currentUser);
+            }
+
+            updateAuthUI();
+            syncShippingSummaryUI();
+            closeAuthModal();
+            showToast(`Chào mừng ${currentUser.name} quay lại Bụi Store!`);
+        }
+
+        function handleRegisterSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById("registerName").value.trim();
+            const email = document.getElementById("registerEmail").value.trim().toLowerCase();
+            const password = document.getElementById("registerPassword").value;
+            const confirmPassword = document.getElementById("registerConfirmPassword").value;
+
+            if (name.length < 2) {
+                setAuthError("Vui lòng nhập họ và tên đầy đủ.");
+                return;
+            }
+            const newUser = {
+                name,
+                email,
+                password,
+                phone: shippingProfile.phone || "",
+                address: shippingProfile.address || ""
+            };
+            registeredUsers.push(newUser);
+            saveJSON("buistore_users", registeredUsers);
+
+            currentUser = {
+                name,
+                email,
+                phone: newUser.phone,
+                address: newUser.address,
+                remember: true
+            };
+            saveJSON("buistore_current_user", currentUser);
+
+            if (!shippingProfile.fullName) {
+                shippingProfile.fullName = name;
+                saveJSON("buistore_shipping_profile", shippingProfile);
+            }
+
+            updateAuthUI();
+            syncShippingSummaryUI();
+            closeAuthModal();
+            showToast(`Đăng ký thành công! Chào mừng ${name} đến với Bụi Store.`);
+        }
+
+        function logoutUser() {
+            currentUser = null;
+            localStorage.removeItem("buistore_current_user");
+            updateAuthUI();
+            syncShippingSummaryUI();
+            showToast("Đã đăng xuất khỏi tài khoản Bụi Store.");
+        }
+
+        function toggleUserDropdown() {
+            const menu = document.getElementById("userDropdownMenu");
+            if (menu) menu.classList.toggle("hidden");
+        }
+
+        function closeUserDropdown() {
+            const menu = document.getElementById("userDropdownMenu");
+            if (menu) menu.classList.add("hidden");
+        }
+
+        function updateAuthUI() {
+            const guestBox = document.getElementById("guestAuthControls");
+            const userBox = document.getElementById("userAccountControls");
+            if (!guestBox || !userBox) return;
+
+            if (currentUser) {
+                guestBox.classList.add("hidden");
+                userBox.classList.remove("hidden");
+                document.getElementById("headerUserName").textContent = currentUser.name;
+                document.getElementById("userAvatarBadge").textContent = currentUser.name.charAt(0).toUpperCase();
+                document.getElementById("dropdownUserName").textContent = currentUser.name;
+                document.getElementById("dropdownUserEmail").textContent = currentUser.email;
+            } else {
+                guestBox.classList.remove("hidden");
+                userBox.classList.add("hidden");
+                closeUserDropdown();
+            }
+            lucide.createIcons();
+        }
+
+        function openOrdersModal() {
+            const modal = document.getElementById("ordersModal");
+            const container = document.getElementById("ordersListContainer");
+            if (!modal || !container) return;
+
+            const userOrders = currentUser
+                ? orders.filter(o => !o.customerEmail || o.customerEmail === currentUser.email)
+                : orders;
+
+            if (userOrders.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12">
+                        <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                            <i data-lucide="package-open" class="w-7 h-7"></i>
+                        </div>
+                        <p class="font-bold text-slate-800 text-sm">Bạn chưa có đơn hàng nào tại Bụi Store</p>
+                        <p class="text-xs text-slate-500 mt-1">Khám phá các mẫu giày chính hãng và đặt hàng ngay nhé.</p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = userOrders.map(ord => `
+                    <div class="rounded-2xl border border-slate-200 p-4 bg-slate-50/70 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-200">
+                            <div>
+                                <span class="font-display font-black text-sm text-slate-950">Mã đơn #${escapeHTML(ord.code)}</span>
+                                <span class="text-xs text-slate-500 ml-2">${escapeHTML(ord.createdAt)}</span>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-extrabold">${escapeHTML(ord.status)}</span>
+                        </div>
+                        ${(ord.customerName || ord.customerPhone || ord.customerAddress) ? `
+                            <div class="text-xs text-slate-600 bg-white rounded-xl p-3 border border-slate-200/70 space-y-0.5">
+                                <p><strong class="text-slate-800">Người nhận:</strong> ${escapeHTML(ord.customerName || "")} ${ord.customerPhone ? "• " + escapeHTML(ord.customerPhone) : ""}</p>
+                                ${ord.customerAddress ? `<p><strong class="text-slate-800">Địa chỉ:</strong> ${escapeHTML(ord.customerAddress)}</p>` : ""}
+                            </div>
+                        ` : ""}
+                        <div class="space-y-1.5">
+                            ${ord.items.map(it => `
+                                <div class="flex items-center justify-between text-xs text-slate-700">
+                                    <span class="font-semibold">${escapeHTML(it.name)} (EU ${escapeHTML(it.size)}) × ${it.qty}</span>
+                                    <span class="font-bold text-slate-900">${formatVND(it.price * it.qty)}</span>
+                                </div>
+                            `).join("")}
+                        </div>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-200 text-sm font-black">
+                            <span>Tổng thanh toán</span>
+                            <span class="font-display text-brand">${formatVND(ord.total)}</span>
+                        </div>
+                    </div>
+                `).join("");
+            }
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function closeOrdersModal() {
+            const modal = document.getElementById("ordersModal");
+            if (!modal) return;
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // --- 8. AI CHATBOT: TRỢ LÝ BỤI STORE ---
+        function toggleChatWindow(forceState) {
+            const popup = document.getElementById("chatPopup");
+            if (!popup) return;
+            const willOpen = typeof forceState === "boolean" ? forceState : popup.classList.contains("hidden");
+            popup.classList.toggle("hidden", !willOpen);
+            if (willOpen) {
+                renderChatMessages();
+                setTimeout(() => document.getElementById("chatInput")?.focus(), 80);
+            }
+            lucide.createIcons();
+        }
+
+        function clearChatHistory() {
+            chatHistory = [
+                {
+                    role: "assistant",
+                    text: "Đã xóa lịch sử trò chuyện. Mình là Trợ lý Bụi Store (buistore.vn) — bạn cần hỗ trợ gì hôm nay?"
+                }
+            ];
+            saveJSON("buistore_chat_history", chatHistory);
+            renderChatMessages();
+        }
+
+        function sendQuickPrompt(promptText) {
+            const input = document.getElementById("chatInput");
+            if (input) input.value = promptText;
+            handleChatSubmit(new Event("submit"));
+        }
+
+        function renderChatMessages() {
+            const container = document.getElementById("chatMessagesContainer");
+            if (!container) return;
+
+            const html = chatHistory.map(msg => {
+                if (msg.role === "user") {
+                    return `
+                        <div class="flex justify-end">
+                            <div class="max-w-[82%] px-4 py-2.5 rounded-2xl rounded-tr-xs bg-brand text-white text-sm font-medium leading-relaxed shadow-2xs">
+                                ${escapeHTML(msg.text)}
+                            </div>
+                        </div>
+                    `;
+                }
+                return `
+                    <div class="flex items-start gap-2.5">
+                        <div class="w-7 h-7 rounded-xl bg-slate-950 text-brand text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">
+                            AI
+                        </div>
+                        <div class="max-w-[82%] px-4 py-2.5 rounded-2xl rounded-tl-xs bg-white border border-slate-200/90 text-slate-800 text-sm leading-relaxed shadow-2xs whitespace-pre-line">
+                            ${escapeHTML(msg.text)}
+                        </div>
+                    </div>
+                `;
+            }).join("");
+
+            const typingHtml = isChatLoading
+                ? `
+                    <div class="flex items-start gap-2.5">
+                        <div class="w-7 h-7 rounded-xl bg-slate-950 text-brand text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">
+                            AI
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl rounded-tl-xs bg-white border border-slate-200/90 flex items-center gap-1.5">
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                        </div>
+                    </div>
+                `
+                : "";
+
+            container.innerHTML = html + typingHtml;
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function buildFallbackAssistantReply(query) {
+            const q = query.toLowerCase();
+            if (q.includes("size") || q.includes("cỡ") || q.includes("chân")) {
+                return "Tại Bụi Store (buistore.vn), form giày thường chuẩn size EU:\n• Chân thon/bình thường: lấy đúng size (TTS) với Air Jordan 1, Dunk Low, Samba OG.\n• Chân bè ngang hoặc đi tất dày: nên nhích +0.5 đến +1 size với Dunk Low, Samba hoặc New Balance.\n• Đổi size miễn phí trong 7 ngày nếu chưa qua sử dụng! Cần hỗ trợ gấp liên hệ Hotline: 0365798265.";
+            }
+            if (q.includes("limited") || q.includes("giới hạn") || q.includes("jordan")) {
+                return "Các mẫu Limited Edition nổi bật tại Bụi Store:\n• Air Jordan 1 Retro High OG 'Chicago Lost & Found' (5.450.000₫)\n• Air Jordan 4 Retro 'Military Blue Industrial' (6.150.000₫)\n• New Balance 2002R 'Protection Pack Rain Cloud' (4.650.000₫)\n• Air Jordan 1 Low OG 'Olive Travis Vibe' (4.390.000₫)";
+            }
+            if (q.includes("đổi trả") || q.includes("chính hãng") || q.includes("auth") || q.includes("bảo hành")) {
+                return "Bụi Store cam kết 100% giày chính hãng Brand-New Fullbox.\n• Đổi size trong vòng 7 ngày kể từ khi nhận hàng (giày còn nguyên tem, sạch đế và fullbox).\n• Giao hàng toàn quốc miễn phí & đóng gói bảo vệ hộp kỹ lưỡng.\n• Hotline hỗ trợ: 0365798265.";
+            }
+            return "Cảm ơn bạn đã liên hệ Bụi Store (buistore.vn — Hotline: 0365798265)! Hiện tại mình đang hỗ trợ tư vấn size giày, mẫu Limited Edition (Jordan, Nike, Adidas, New Balance, Converse) và chính sách đổi trả 7 ngày. Bạn đang quan tâm đến mẫu nào ạ?";
+        }
+
+        async function fetchGeminiAssistantReply(userText) {
+            const apiKey = "";
+            const systemPrompt =
+                "Bạn là Trợ lý Bụi Store (buistore.vn, Hotline: 0365798265) — cửa hàng bán giày sneaker chính hãng cao cấp Brand-New 100% Fullbox & Limited Edition. " +
+                "Hãy trả lời bằng tiếng Việt tự nhiên, thân thiện, ngắn gọn, rõ ràng. " +
+                "Thông tin cửa hàng: Hotline 0365798265, 100% chính hãng Fullbox, đổi size trong 7 ngày, giao hàng toàn quốc, các thương hiệu Jordan, Nike, Adidas, New Balance, Converse.";
+
+            const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+
+            const contentsPayload = chatHistory.slice(-8).map(m => ({
+                role: m.role === "user" ? "user" : "model",
+                parts: [{ text: m.text }]
+            }));
+
+            const response = await fetch(endpoint, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    systemInstruction: {
+                        parts: [{ text: systemPrompt }]
+                    },
+                    contents: contentsPayload
+                })
+            });
+
+            if (!response.ok) {
+                throw new Error("API response not ok");
+            }
+
+            const data = await response.json();
+            const replyText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+            if (!replyText || !replyText.trim()) {
+                throw new Error("Empty reply");
+            }
+            return replyText.trim();
+        }
+
+        async function handleChatSubmit(event) {
+            event.preventDefault();
+            if (isChatLoading) return;
+
+            const input = document.getElementById("chatInput");
+            const text = (input?.value || "").trim();
+            if (!text) return;
+
+            input.value = "";
+            chatHistory.push({ role: "user", text });
+            saveJSON("buistore_chat_history", chatHistory);
+
+            isChatLoading = true;
+            renderChatMessages();
+
+            let reply = "";
+            try {
+                reply = await fetchGeminiAssistantReply(text);
+            } catch (err) {
+                reply = buildFallbackAssistantReply(text);
+            } finally {
+                isChatLoading = false;
+            }
+
+            chatHistory.push({ role: "assistant", text: reply });
+            saveJSON("buistore_chat_history", chatHistory);
+            renderChatMessages();
+        }
+
+        // --- 9. GLOBAL KEYBOARD & DOCUMENT LISTENERS ---
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                toggleFilterDrawer(false);
+                toggleCartDrawer(false);
+                closeQuickView();
+                closeShippingModal();
+                closeAuthModal();
+                closeOrdersModal();
+                toggleChatWindow(false);
+                closeUserDropdown();
+                hideSearchDropdown();
+            }
+        });
+
+        document.addEventListener("click", (event) => {
+            const userControls = document.getElementById("userAccountControls");
+            if (userControls && !userControls.contains(event.target)) {
+                closeUserDropdown();
+            }
+            const searchBarContainer = document.getElementById("searchBarContainer");
+            if (searchBarContainer && !searchBarContainer.contains(event.target)) {
+                hideSearchDropdown();
+            }
+        });
+
+        // --- 10. INITIALIZATION ---
+        document.addEventListener("DOMContentLoaded", () => {
+            initFilterControls();
+            syncFilterUI();
+            renderProducts();
+            renderCart();
+            updateAuthUI();
+            syncShippingSummaryUI();
+            renderChatMessages();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
